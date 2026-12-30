@@ -1,0 +1,23 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.watchhw.ime'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.watchhw.ime"
+        minSdk 21
+        targetSdk 34
+        versionCode 4
+        versionName "1.2.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Pure Android SDK + offline MakeMeAHanzi / HanziLookup stroke models: zero native ABI issues.
+}

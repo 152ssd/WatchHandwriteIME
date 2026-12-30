@@ -1,0 +1,20 @@
+# Build artifacts & local caches
+build_out/
+dist/
+build/
+app/build/
+.gradle/
+.idea/
+*.iml
+local.properties
+
+# Local signing keystores & compiled APKs (released via GitHub Releases)
+*.jks
+*.keystore
+*.apk
+*.idsig
+
+# Local reference / OS files
+build_ref/
+.DS_Store
+Thumbs.db

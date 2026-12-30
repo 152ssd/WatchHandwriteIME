@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">腕上手写</string>
+    <string name="subtype_zh_hw">中文手写（圆表）</string>
+</resources>

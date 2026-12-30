@@ -1,0 +1,2 @@
+rootProject.name = "WatchHandwriteIME"
+include ':app'

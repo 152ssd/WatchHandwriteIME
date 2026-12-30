@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0 = auto detect screen shape, 1 = force Round watch layout, 2 = force Square/Rectangular watch layout -->
+    <integer name="watch_screen_mode">0</integer>
+</resources>
